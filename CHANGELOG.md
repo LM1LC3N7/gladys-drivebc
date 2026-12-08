@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Fixed
+
+- French trademark notice: "du gouvernement" instead of "de le gouvernement"
+
 ## [0.1.3] - 2026-12-08
 
 ### Changed
