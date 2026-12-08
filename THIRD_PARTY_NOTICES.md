@@ -24,3 +24,5 @@ and the observed answers. The integration is not endorsed by the Province of Bri
 
 The only runtime dependency is `@gladysassistant/integration-sdk` (Apache-2.0); its license ships in
 `node_modules/@gladysassistant/integration-sdk/LICENSE` of the image.
+
+DriveBC and its logo are trademarks of the Government of British Columbia. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Government of British Columbia.

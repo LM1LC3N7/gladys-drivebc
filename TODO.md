@@ -67,6 +67,7 @@
   on a later page, and the unreadable check before `persist()` (which already refuses an unreadable /data).
 - **Counts of a failed read are never published** (nothing rather than 0); the status says since when.
 - **`connected`** shown when the last read of at least one zone succeeded less than 2 hours ago.
+- 2026-12-08 — Logo: forbidden; the Open511 data is under the OGL-BC (https://www2.gov.bc.ca/gov/content/data/policy-standards/open-data/open-government-licence-bc) which does not license the names, crests, logos or other official marks of the Information Provider; the DriveBC logo also carries the BC government mark (see https://www2.gov.bc.ca/gov/content/home/copyright, permission required); holder read in the footer ('© 2026 Government of British Columbia').
 
 ## Next patch (review r3, 7218efa)
 

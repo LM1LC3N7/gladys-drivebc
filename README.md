@@ -32,3 +32,5 @@ real-clock test serves it from a local HTTP server.
 ## License
 
 Apache-2.0, see [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+DriveBC and its logo are trademarks of the Government of British Columbia. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Government of British Columbia.

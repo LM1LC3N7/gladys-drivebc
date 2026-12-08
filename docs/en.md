@@ -107,3 +107,5 @@ and per zone the ids of the events already seen with a salted fingerprint of the
 - The texts of DriveBC are in English only.
 - "No event" is the HTTP 500 with code 1008 of DriveBC: should DriveBC ever send that exact answer during an outage,
   a zone would show 0 after two such reads in a row (one interval apart).
+
+DriveBC and its logo are trademarks of the Government of British Columbia. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Government of British Columbia.

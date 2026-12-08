@@ -117,3 +117,5 @@ ses coordonnées.
 - Les textes de DriveBC sont en anglais seulement.
 - « Aucun événement » est le HTTP 500 au code 1008 de DriveBC : si DriveBC envoyait un jour cette réponse exacte
   pendant une panne, une zone montrerait 0 après deux telles lectures de suite (à un intervalle d'écart).
+
+DriveBC et son logo sont des marques de le gouvernement de la Colombie-Britannique. Cette intégration est non officielle, sans lien avec le gouvernement de la Colombie-Britannique ni approuvée par le gouvernement de la Colombie-Britannique.
